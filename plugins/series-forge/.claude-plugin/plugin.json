@@ -1,0 +1,12 @@
+{
+  "name": "series-forge",
+  "version": "1.0.0",
+  "description": "Produce a full scripted AI series from premise to delivery: enforceable canon, character identity locks, shot lists, prompt assembly, batch generation, continuity validation and a production control room.",
+  "author": { "name": "Ariel Aizenshtat" },
+  "homepage": "https://github.com/arielaizn/series-forge",
+  "keywords": [
+    "series", "screenwriting", "showrunner", "ai-video", "shot-list",
+    "continuity", "canon", "prompt-engineering", "image-generation",
+    "storyboard", "production", "hebrew"
+  ]
+}

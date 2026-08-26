@@ -1,0 +1,17 @@
+{
+  "name": "series-forge",
+  "owner": { "name": "Ariel Aizenshtat" },
+  "metadata": {
+    "description": "End-to-end method for producing a complete scripted series with AI — 23 stage skills, an enforceable canon, and working tooling.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "series-forge",
+      "description": "Produce a full scripted AI series from premise to delivery: enforceable canon, character identity locks, shot lists, prompt assembly, batch generation, continuity validation and a production control room.",
+      "version": "1.0.0",
+      "author": { "name": "Ariel Aizenshtat" },
+      "source": "./plugins/series-forge"
+    }
+  ]
+}
